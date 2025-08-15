@@ -1,0 +1,16 @@
+.logger {
+  border: 2px solid white;
+  border-radius: 10%;
+
+  background-color: var(--bg-color-primary, #242424);
+
+  width: inherit;
+  height: inherit;
+
+  display: flex;
+  place-content: center;
+
+  position: fixed;
+  top: 10px;
+  right: 15px;
+}
